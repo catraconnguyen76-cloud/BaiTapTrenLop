@@ -1,0 +1,14 @@
+D:\C#\Baitap02_3\Baitap02_3\bin\Debug\net10.0\Baitap02_3.exe
+D:\C#\Baitap02_3\Baitap02_3\bin\Debug\net10.0\Baitap02_3.deps.json
+D:\C#\Baitap02_3\Baitap02_3\bin\Debug\net10.0\Baitap02_3.runtimeconfig.json
+D:\C#\Baitap02_3\Baitap02_3\bin\Debug\net10.0\Baitap02_3.dll
+D:\C#\Baitap02_3\Baitap02_3\bin\Debug\net10.0\Baitap02_3.pdb
+D:\C#\Baitap02_3\Baitap02_3\obj\Debug\net10.0\Baitap02_3.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Baitap02_3\Baitap02_3\obj\Debug\net10.0\Baitap02_3.AssemblyInfoInputs.cache
+D:\C#\Baitap02_3\Baitap02_3\obj\Debug\net10.0\Baitap02_3.AssemblyInfo.cs
+D:\C#\Baitap02_3\Baitap02_3\obj\Debug\net10.0\Baitap02_3.csproj.CoreCompileInputs.cache
+D:\C#\Baitap02_3\Baitap02_3\obj\Debug\net10.0\Baitap02_3.dll
+D:\C#\Baitap02_3\Baitap02_3\obj\Debug\net10.0\refint\Baitap02_3.dll
+D:\C#\Baitap02_3\Baitap02_3\obj\Debug\net10.0\Baitap02_3.pdb
+D:\C#\Baitap02_3\Baitap02_3\obj\Debug\net10.0\Baitap02_3.genruntimeconfig.cache
+D:\C#\Baitap02_3\Baitap02_3\obj\Debug\net10.0\ref\Baitap02_3.dll
